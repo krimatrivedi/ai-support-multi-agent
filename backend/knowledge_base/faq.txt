@@ -1,0 +1,14 @@
+Question: How do I reset my password?
+Answer: You can reset your password by clicking on the 'Forgot Password' link on the login page and following the instructions sent to your email.
+
+Question: What are your support hours?
+Answer: Our support team is available 24/7 via chat and email. Phone support is available from 9 AM to 5 PM EST, Monday through Friday.
+
+Question: How can I upgrade my subscription?
+Answer: To upgrade your subscription, go to the 'Billing' section in your account settings and select the plan you'd like to switch to.
+
+Question: Do you offer refunds?
+Answer: Yes, we offer a 30-day money-back guarantee for all our paid plans. Contact support if you'd like to request a refund.
+
+Question: How do I contact technical support?
+Answer: You can contact technical support by opening a ticket in the 'Support' tab of your dashboard or by emailing support@example.com.
